@@ -1,0 +1,7 @@
+pytest>=7.0
+black>=24.0
+isort>=5.12
+ruff>=0.4
+pymilvus>=2.0.0
+pyarrow>=21.0.0
+FlagEmbedding==1.2.8

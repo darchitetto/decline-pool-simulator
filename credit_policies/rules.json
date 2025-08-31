@@ -1,0 +1,27 @@
+[
+  {
+    "rule_name": "Resturants in TX and CA",
+    "hard_rules": {
+      "naics_code": "722511.0",
+      "business_type": [
+        "LLC",
+        "Corporation"
+      ],
+      "nonprofit_indicator": "N",
+      "borrower_state": [
+        "CA",
+        "TX"
+      ],
+      "min_initial_approval_amount": 50000,
+      "max_initial_approval_amount": 2000000
+    },
+    "soft_rules": {
+      "min_initial_approval_amount": 500000,
+      "min_business_age": 3,
+      "min_jobs_reported": 5,
+      "max_approval_per_job": ".20",
+      "forgivness_indicator": "Y",
+      "min_forgivness_ratio": ".06"
+    }
+  }
+]
